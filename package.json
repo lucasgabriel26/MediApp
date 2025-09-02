@@ -1,0 +1,15 @@
+{
+  "name": "mediapp",
+  "version": "1.0.0",
+  "description": "Mini projeto para a disciplina de programação II",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Lucas Gabriel",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  }
+}
